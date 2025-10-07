@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">BMI Kalkulator</string>
+    <string name="bmi_underweight">Niedowaga</string>
+    <string name="bmi_normal">Prawidłowa waga</string>
+    <string name="bmi_overweight">Nadwaga</string>
+    <string name="bmi_obesity">Otyłość</string>
+    <string name="error_empty_fields">Wpisz wagę oraz wzrost.</string>
+</resources>
